@@ -428,6 +428,21 @@
       "homepage": "http://mzdiz.pl/",
       "license": "Public sector information (KPD MMTIS)",
       "attribution": "Dane: MZDiZ Włocławek"
+    },
+    {
+      "id": "tczew",
+      "name": "Tczew (Komunikacja Miejska Tczew)",
+      "group": "city",
+      "city": "Tczew",
+      "region": "pomorskie",
+      "discover": {
+        "page": "https://komunikacja.tczew.pl/17-2/",
+        "pattern": "https://komunikacja\\.tczew\\.pl/wp-content/uploads/\\d{4}/\\d{2}/(?<from>\\d{8})_(?<to>\\d{8})\\.zip",
+        "pick": "covering"
+      },
+      "homepage": "https://komunikacja.tczew.pl/17-2/",
+      "license": "Otwarte dane",
+      "attribution": "Dane: Gmina Miejska Tczew, Biuro Transportu i Mobilności"
     }
   ]
 }
